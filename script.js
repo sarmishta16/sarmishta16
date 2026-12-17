@@ -191,14 +191,16 @@ const topics = [
   },
   {
     id: "techno", // Techno Horizon role
-    chip: "Techno Horizon", // chip label
+    chip: "Techno Horizon analyst", // chip label
     ask: "What did she do at Techno Horizon?", // chip question
-    phrases: ["techno horizon", "technology associate", "hospitality technology"], // Techno Horizon phrases
-    words: ["techno", "horizon", "hospitality", "iot", "startup"], // Techno Horizon words
-    text: ["From May 2024 to May 2025, Sarmishta was a Technology Associate at Techno Horizon in Dubai, supporting hospitality technology projects that combined AI, IoT, and cybersecurity."], // overview
+    phrases: ["techno horizon", "cybersecurity analyst", "security analyst", "hospitality technology"], // Techno Horizon phrases
+    words: ["techno", "horizon", "hospitality", "iot", "startup", "analyst", "vulnerability", "vulnerabilities", "triage"], // Techno Horizon words
+    text: ["From May 2024 to May 2025, Sarmishta was a Cybersecurity Analyst at Techno Horizon in Dubai, owning security monitoring, risk assessment, and data protection for AI and IoT enabled hospitality technology."], // overview
     bullets: [
-      "Integrated secure AI driven systems with access control, data protection, and secure onboarding workflows, improving check in efficiency by 18%.", // bullet 1
-      "Designed data analysis models to spot anomalies in customer behavior and digital transactions, supporting fraud detection and a 20% operational efficiency improvement.", // bullet 2
+      "Monitored and triaged security events across client systems, investigating suspicious activity and escalating incidents.", // bullet 1
+      "Ran vulnerability and risk assessments on AI and IoT deployments and hardened access control and data protection.", // bullet 1b
+      "Secured guest onboarding with role based access control and data protection, improving check in efficiency by 18%.", // bullet 1c
+      "Built anomaly detection models on customer behavior and digital transactions, supporting fraud detection and a 20% operational efficiency improvement.", // bullet 2
     ],
     links: [L.experience], // useful links
     next: ["experience", "projects", "strengths"], // suggested next topics
@@ -213,7 +215,7 @@ const topics = [
     text: ["Sarmishta has three roles, most recent first:"], // lead in
     bullets: [
       "Bloomberg LP, New York (Jun to Aug 2026): Business Information Security Intern on the CISO team supporting Finance. Microsoft 365 migration risk assessment and a phishing simulation analytics dashboard.", // role 1
-      "Techno Horizon, Dubai (May 2024 to May 2025): Technology Associate on AI, IoT, and cybersecurity hospitality projects.", // role 2
+      "Techno Horizon, Dubai (May 2024 to May 2025): Cybersecurity Analyst covering security monitoring, vulnerability and risk assessment, and fraud focused anomaly detection.", // role 2
       "Mashreq Bank, Dubai (Jul to Sep 2022): Cybersecurity and Engineering Intern working with AML and compliance teams, SIEM monitoring, and NIST / ISO 27001 control testing.", // role 3
     ],
     links: [L.experience, L.resume], // useful links
