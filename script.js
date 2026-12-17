@@ -154,7 +154,7 @@ const topics = [
     words: ["m365", "o365", "migration", "migrating", "sharepoint", "teams", "onedrive"], // M365 words
     text: [
       "At Bloomberg, Sarmishta assessed the security risks of migrating the firm's secure finance environment to Microsoft 365.", // what
-      "She evaluated access controls, data protection, and regulatory compliance gaps against NIST and internal policy, worked cross functionally to understand how the environment was used, and turned the findings into risk based governance and mitigation recommendations for CISO leadership.", // how
+      "She evaluated access controls, data protection, and regulatory compliance gaps against NIST and internal policy, partnered cross functionally, and turned the findings into risk based governance and mitigation recommendations for CISO leadership.", // how
       "It is a good example of the work she wants to keep doing: translating a technical change into business risk that leadership can act on.", // why it matters
     ],
     links: [L.experience], // useful links
@@ -168,7 +168,7 @@ const topics = [
     words: ["phishing", "dashboard", "dashboards", "awareness", "simulation", "qlik"], // dashboard words
     text: [
       "Sarmishta built an interactive phishing simulation analytics dashboard for Bloomberg's CISO team, analyzing large data sets from phishing campaigns.", // what
-      "She designed two metrics for it: a resilience ratio and a composite human risk score, so leadership could monitor compliance and oversight over time rather than looking at one campaign at a time.", // metrics
+      "It tracks a resilience ratio and a composite human risk score, supporting ongoing compliance monitoring and oversight.", // metrics
       "The analysis surfaced a previously untracked group of employees who never responded to simulations at all, which became a new focus for leadership.", // result
     ],
     links: [L.experience], // useful links
@@ -245,7 +245,7 @@ const topics = [
     phrases: ["start date", "when can she start", "when is she available", "when does she graduate", "graduation date", "notice period"], // timing phrases
     words: ["available", "availability", "start", "graduate", "graduating", "graduation", "timeline", "when"], // timing words
     text: [
-      "Sarmishta completes her MS in Cybersecurity coursework at NYIT in December 2026 and is actively interviewing for full time roles in New York.", // timing
+      "Sarmishta completes her MS in Cybersecurity coursework at NYIT in December 2026 and is looking for full time roles in New York.", // timing
       "For a specific start date, the best route is to ask her directly.", // pointer
     ],
     links: [L.email, L.linkedin], // contact links
@@ -272,8 +272,8 @@ const topics = [
     words: ["grc", "compliance", "governance", "regulatory", "audit", "controls", "aml", "kyc", "bsa", "sanctions", "policy", "risk"], // GRC words
     text: ["Her GRC experience is hands on, not just coursework:"], // lead in
     bullets: [
-      "Risk assessment and control testing against NIST and ISO 27001 (Mashreq Bank, Bloomberg)", // bullet 1
-      "Regulatory compliance gap analysis and risk based governance recommendations for CISO leadership (Bloomberg)", // bullet 2
+      "Risk assessment and control testing against NIST and ISO 27001 (Mashreq Bank)", // bullet 1
+      "Regulatory compliance gap analysis against NIST and internal policy, with risk based governance recommendations for CISO leadership (Bloomberg)", // bullet 2
       "Compliance monitoring and oversight through metrics and dashboards (Bloomberg)", // bullet 3
       "BSA/AML, KYC, sanctions concepts, and transaction monitoring alongside AML teams (Mashreq Bank)", // bullet 4
       "Product risk review, consumer protection, and DeFi / digital asset risk", // bullet 5
@@ -388,7 +388,7 @@ const topics = [
     phrases: ["cybersecurity club", "club president", "take initiative"], // leadership phrases
     words: ["leadership", "lead", "leader", "club", "president", "initiative", "ownership", "extracurricular"], // leadership words
     text: [
-      "Sarmishta is President of the Cybersecurity Club at her school, organizing activities and bringing students into security.", // club
+      "Sarmishta is the current President of the Cybersecurity Club at her school.", // club
       "At work she shows the same ownership: at Bloomberg she delivered recommendations directly to CISO leadership and proactively surfaced an untracked group of employees in the phishing data.", // work
     ],
     next: ["strengths", "bloomberg", "culture"], // suggested next topics
@@ -402,7 +402,7 @@ const topics = [
     text: ["Three things stand out:"], // lead in
     bullets: [
       "She speaks business risk. At Bloomberg she turned a Microsoft 365 migration into risk based recommendations for CISO leadership.", // strength 1
-      "She is analytical and hands on: SIEM monitoring and alert tuning at Mashreq Bank, and a phishing analytics dashboard with metrics she designed herself.", // strength 2
+      "She is analytical and hands on: SIEM monitoring and alert tuning at Mashreq Bank, and a phishing analytics dashboard with a resilience ratio and composite human risk score.", // strength 2
       "She takes ownership, from leading her school's Cybersecurity Club to surfacing risks nobody was tracking.", // strength 3
     ],
     links: [L.resume, L.email], // useful links
@@ -479,7 +479,7 @@ const topics = [
     ask: "What are her salary expectations?", // chip question
     phrases: ["salary expectations", "expected salary", "work authorization", "visa sponsorship", "need sponsorship"], // private phrases
     words: ["salary", "compensation", "pay", "visa", "sponsorship", "sponsor", "authorization", "opt", "stem", "h1b"], // private words
-    text: ["That's best discussed with Sarmishta directly so you get an accurate, current answer. She is quick to respond by email or LinkedIn."], // reply
+    text: ["That's best discussed with Sarmishta directly so you get an accurate, current answer. You can reach her by email or LinkedIn."], // reply
     links: [L.email, L.linkedin], // contact links
     next: ["roles", "availability"], // suggested next topics
   },
