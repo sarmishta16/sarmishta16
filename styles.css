@@ -1288,3 +1288,24 @@ mark {
     font-size: 0.95rem;
   }
 }
+
+/* ===== Ask Sarmishta AI: upgraded chat styles ===== */
+.ai-header-actions { display: flex; gap: 8px; align-items: center; } /* groups New chat and close */
+.ai-reset { min-height: 36px; padding: 0 10px; border: 1px solid rgba(123, 232, 255, 0.2); border-radius: 8px; background: rgba(3, 8, 15, 0.52); color: var(--muted); cursor: pointer; font-weight: 700; font-size: 0.8rem; } /* subtle reset button */
+.ai-reset:hover, .ai-reset:focus-visible { color: var(--text); border-color: rgba(69, 232, 255, 0.6); } /* hover state */
+.ai-messages { max-height: min(420px, calc(100vh - 300px)); } /* more room for richer answers */
+.ai-message p { margin: 0; } /* tight paragraphs */
+.ai-message p + p, .ai-message ul + p { margin-top: 8px; } /* space between paragraphs */
+.ai-message ul { margin: 8px 0 0; padding-left: 18px; } /* bullet list inside answers */
+.ai-message li + li { margin-top: 6px; } /* space between bullets */
+.ai-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; } /* row of link buttons */
+.ai-link { display: inline-flex; align-items: center; min-height: 30px; padding: 0 10px; border: 1px solid rgba(69, 232, 255, 0.45); border-radius: 999px; color: #8ff0ff; font-size: 0.82rem; font-weight: 700; text-decoration: none; } /* pill links */
+.ai-link:hover, .ai-link:focus-visible { background: rgba(69, 232, 255, 0.12); } /* hover state */
+.ai-suggestions button:hover, .ai-suggestions button:focus-visible { border-color: rgba(69, 232, 255, 0.7); } /* chip hover */
+.ai-suggestions:empty { display: none; } /* hide the row when there are no chips */
+.ai-typing { display: inline-flex; gap: 5px; align-items: center; padding: 14px 14px; } /* typing bubble */
+.ai-typing span { width: 7px; height: 7px; border-radius: 50%; background: #8ff0ff; opacity: 0.4; animation: aiDot 1s infinite ease-in-out; } /* one dot */
+.ai-typing span:nth-child(2) { animation-delay: 0.15s; } /* second dot delay */
+.ai-typing span:nth-child(3) { animation-delay: 0.3s; } /* third dot delay */
+@keyframes aiDot { 50% { opacity: 1; transform: translateY(-3px); } } /* bounce */
+@media (prefers-reduced-motion: reduce) { .ai-typing span { animation: none; opacity: 0.8; } } /* respect reduced motion */

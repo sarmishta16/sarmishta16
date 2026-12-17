@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=bloomberg-2026" />
+    <link rel="stylesheet" href="./styles.css?v=chatbot-2" />
   </head>
   <body>
     <div class="site-shell">
@@ -64,6 +64,7 @@
                 <span>Resume grounded answers for recruiters and security teams</span>
               </div>
               <div class="ai-prompt-actions">
+                <button type="button" data-ai-prompt="What did she do at Bloomberg?">Bloomberg</button>
                 <button type="button" data-ai-prompt="What roles is Sarmishta targeting?">Target roles</button>
                 <button type="button" data-ai-prompt="What are Sarmishta's strengths?">Strengths</button>
                 <button type="button" data-ai-prompt="Why is Sarmishta interested in fintech security?">FinTech fit</button>
@@ -488,28 +489,21 @@
               <strong>Ask Sarmishta AI</strong>
               <span>Resume grounded assistant</span>
             </div>
-            <button class="ai-close" type="button" data-ai-close aria-label="Close assistant">×</button>
-          </div>
-          <div class="ai-messages" data-ai-messages>
-            <div class="ai-message bot">
-              Hi, I can answer recruiter style questions about Sarmishta's education, experience, projects,
-              skills, certifications, and contact details.
+            <div class="ai-header-actions">
+              <button class="ai-reset" type="button" data-ai-reset aria-label="Start a new chat">New chat</button>
+              <button class="ai-close" type="button" data-ai-close aria-label="Close assistant">×</button>
             </div>
           </div>
-          <div class="ai-suggestions" aria-label="Suggested questions">
-            <button type="button" data-question="What is Sarmishta studying?">Education</button>
-            <button type="button" data-question="What did she do at Bloomberg?">Bloomberg</button>
-            <button type="button" data-question="What cybersecurity experience does she have?">Experience</button>
-            <button type="button" data-question="What tools does she know?">Skills</button>
-          </div>
+          <div class="ai-messages" data-ai-messages role="log" aria-live="polite"></div>
+          <div class="ai-suggestions" aria-label="Suggested questions"></div>
           <form class="ai-form" data-ai-form>
             <label class="sr-only" for="ai-question">Ask a question about Sarmishta</label>
-            <input id="ai-question" name="question" type="text" autocomplete="off" placeholder="Ask about Sarmishta..." />
+            <input id="ai-question" name="question" type="text" autocomplete="off" placeholder="Ask anything about Sarmishta" maxlength="300" />
             <button type="submit">Send</button>
           </form>
         </div>
       </section>
     </div>
-    <script src="./script.js?v=bloomberg-2026"></script>
+    <script src="./script.js?v=chatbot-2"></script>
   </body>
 </html>
