@@ -54,14 +54,19 @@ const heroPromptButtons = document.querySelectorAll("[data-ai-prompt]");
 
 const resumeAnswers = [
   {
+    keywords: ["bloomberg", "ciso", "biso", "business information security", "microsoft 365", "m365", "migration", "phishing", "dashboard", "human risk"],
+    answer:
+      "From June to August 2026, Sarmishta was a Business Information Security Intern on Bloomberg's CISO team, supporting the Finance department in New York. She assessed the security risks of migrating the firm's secure finance environment to Microsoft 365, evaluating access controls, data protection, and regulatory compliance gaps against NIST and internal policy, and delivered risk based governance and mitigation recommendations to CISO leadership. She also built an interactive phishing simulation analytics dashboard with a resilience ratio and a composite human risk score, which surfaced a previously untracked group of non responding employees for leadership.",
+  },
+  {
     keywords: ["role", "roles", "target", "job", "jobs", "position", "positions", "career", "looking for", "interested in"],
     answer:
-      "Sarmishta is targeting early-career cybersecurity roles such as Security Analyst, Cybersecurity Analyst, GRC Analyst, Risk/Compliance/Governance Analyst, and Threat Intelligence Analyst. She is also open to adjacent roles such as SOC Analyst, Security Risk Management Intern, Cybersecurity Consulting Analyst, and FinTech security roles. Long term, she is interested in security strategy, risk leadership, BISO-style work, and cybersecurity at the intersection of finance and technology.",
+      "Sarmishta is targeting full time early career roles in New York such as GRC Analyst, Security Risk Analyst, Business Information Security Analyst, Cybersecurity Analyst, and Compliance or Governance Analyst, especially in FinTech and financial services. She is also open to adjacent roles such as Threat Intelligence Analyst, SOC Analyst, and Cybersecurity Consulting Analyst. Long term, she is interested in security strategy, risk leadership, BISO-style work, and cybersecurity at the intersection of finance and technology.",
   },
   {
     keywords: ["strength", "strengths", "why hire", "stand out", "different", "best at", "value"],
     answer:
-      "Three strengths stand out: first, she connects cybersecurity decisions to business risk and real-world impact, especially in fintech and enterprise settings. Second, she has hands-on technical and analytical ability across tools like Splunk, Wireshark, Nmap, and Nessus, plus project work involving threat intelligence, APIs, file integrity monitoring, and data-driven analysis. Third, she shows ownership and initiative through internships, startup-style experience, Cybersecurity Club leadership, and proactive outreach to professors, recruiters, and industry professionals.",
+      "Three strengths stand out: first, she connects cybersecurity decisions to business risk and real world impact, proven on Bloomberg's CISO team where she delivered risk based recommendations to leadership. Second, she has hands-on technical and analytical ability across tools like Splunk, Wireshark, Nmap, and Nessus, plus data driven analysis like the phishing simulation dashboard she built at Bloomberg. Third, she shows ownership and initiative through internships, startup style experience, Cybersecurity Club leadership, and proactive outreach to professors, recruiters, and industry professionals.",
   },
   {
     keywords: ["interest", "interests", "excited", "learning", "learn", "curious", "specialize", "specialization"],
@@ -81,7 +86,7 @@ const resumeAnswers = [
   {
     keywords: ["fintech", "finance", "financial", "banking", "fraud", "money", "biso", "business information security officer"],
     answer:
-      "FinTech security is a strong fit for Sarmishta because it combines cybersecurity, business risk, fraud prevention, compliance, and user trust. Her banking internship at Mashreq Bank and her interest in risk intelligence make finance-and-technology security roles especially aligned with her long-term direction.",
+      "FinTech security is a strong fit for Sarmishta because it combines cybersecurity, business risk, fraud prevention, compliance, and user trust. She has worked on both sides of it: on Bloomberg's CISO team supporting Finance, and at Mashreq Bank alongside AML and compliance teams on transaction monitoring and customer data systems. That, plus her BSA/AML, KYC, and DeFi risk background, makes finance and technology security roles a natural fit for her long term direction.",
   },
   {
     keywords: ["leadership", "club", "president", "initiative", "ownership", "lead"],
@@ -91,17 +96,17 @@ const resumeAnswers = [
   {
     keywords: ["education", "study", "studying", "degree", "master", "masters", "university", "school", "college", "gpa"],
     answer:
-      "Sarmishta is pursuing a Master of Science in Cybersecurity at New York Institute of Technology in Manhattan, New York, with a 3.8 GPA. She also completed a Bachelor of Science in Computer Science Hons. Cybersecurity at Heriot-Watt University in Dubai with a 3.7 GPA.",
+      "Sarmishta is pursuing a Master of Science in Cybersecurity at New York Institute of Technology in Manhattan, New York, with a 3.8 GPA. She also completed a Bachelor of Science in Computer Science Hons. Cybersecurity at Heriot Watt University in Dubai with a 3.7 GPA.",
   },
   {
     keywords: ["experience", "work", "internship", "intern", "company", "techno", "mashreq", "bank"],
     answer:
-      "Her experience includes a Technology Associate role at Techno Horizon in Dubai, where she supported AI, IoT, and cybersecurity-enabled hospitality technology projects, and a Cybersecurity and Engineering Internship at Mashreq Bank, where she worked on SIEM monitoring, authentication systems, access control, and risk assessments.",
+      "Her most recent role was Business Information Security Intern on Bloomberg's CISO team in New York (June to August 2026), covering Microsoft 365 migration risk and phishing simulation analytics. Before that she was a Technology Associate at Techno Horizon in Dubai, supporting AI, IoT, and cybersecurity enabled hospitality projects, and a Cybersecurity and Engineering Intern at Mashreq Bank, working with AML and compliance teams on access controls, SIEM monitoring, and control testing.",
   },
   {
     keywords: ["skills", "tools", "technology", "technologies", "siem", "splunk", "wireshark", "nmap", "nessus", "burp", "snort", "kali"],
     answer:
-      "Her security toolkit includes Splunk SIEM, Wireshark, Nmap, Nessus, Burp Suite, Snort IDS, and Kali Linux. She also works with Python, JavaScript, SQL, Solidity, Bash, PowerShell, REST API integration, AWS, Microsoft Azure, network security, cloud security, access control, and traffic analysis.",
+      "Her security toolkit includes Splunk SIEM, Qlik, Wireshark, Nmap, Nessus, Burp Suite, Snort IDS, and Kali Linux. On the GRC side she brings compliance governance, compliance testing and monitoring, BSA/AML and KYC, transaction monitoring, and product risk review. She also works with Python, JavaScript, SQL, Solidity, Bash, PowerShell, REST API integration, AWS, Microsoft Azure, network security, cloud security, access control, and traffic analysis.",
   },
   {
     keywords: ["project", "projects", "github", "smart contract", "ethereum", "blockchain", "threat intelligence", "harvester", "ai api", "api builder", "file integrity", "fim", "monitoring"],
@@ -114,9 +119,9 @@ const resumeAnswers = [
       "Her certifications and simulations include Blockchain: Beyond the Basics from LinkedIn Learning, IT Security Foundations: Network Security from LinkedIn Learning, the Mastercard Cybersecurity Job Simulation on Forage, and the Deloitte Cybersecurity Job Simulation on Forage.",
   },
   {
-    keywords: ["framework", "frameworks", "nist", "iso", "owasp", "mitre", "att&ck", "methodology", "methodologies"],
+    keywords: ["framework", "frameworks", "nist", "iso", "owasp", "mitre", "att&ck", "methodology", "methodologies", "grc", "compliance", "aml", "kyc", "governance"],
     answer:
-      "She has resume-backed exposure to NIST, ISO 27001, OWASP Top 10, and MITRE ATT&CK, with practical interest in risk assessment, threat modeling, SIEM analytics, incident response, digital forensics, penetration testing, and blockchain security.",
+      "She has applied NIST and ISO 27001 in practice at Bloomberg and Mashreq Bank, alongside compliance governance, BSA/AML and KYC concepts, OWASP Top 10, and MITRE ATT&CK, with practical interest in risk assessment, threat modeling, SIEM analytics, incident response, digital forensics, penetration testing, and blockchain security.",
   },
   {
     keywords: ["contact", "email", "phone", "linkedin", "reach", "connect", "hire"],
@@ -136,7 +141,7 @@ const resumeAnswers = [
   {
     keywords: ["summary", "about", "profile", "who", "tell me about"],
     answer:
-      "Sarmishta is a cybersecurity master's student with a computer science foundation, hands-on security tooling experience, and a strong business-plus-security mindset. She is especially interested in security analysis, GRC, threat intelligence, fintech security, AI security, and risk intelligence. Her long-term direction is to work where cybersecurity, business strategy, and global risk intelligence meet.",
+      "Sarmishta is a cybersecurity master's student at NYIT and former Business Information Security intern at Bloomberg, with a computer science foundation, hands on security tooling experience, and a strong business plus security mindset. She is especially interested in security analysis, GRC, threat intelligence, fintech security, AI security, and risk intelligence. Her long-term direction is to work where cybersecurity, business strategy, and global risk intelligence meet.",
   },
 ];
 
