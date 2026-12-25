@@ -62,7 +62,7 @@ const heroPromptButtons = document.querySelectorAll("[data-ai-prompt]"); // quic
 const aiResetButton = document.querySelector("[data-ai-reset]"); // the "new chat" button
 
 // Shared links used in answers
-const RESUME_URL = "./Sarmishta-Aratikatla-Resume.pdf?v=2026-12-25b"; // current resume file
+const RESUME_URL = "./Sarmishta-Aratikatla-Resume.pdf?v=2026-12-25c"; // current resume file
 const LINKEDIN_URL = "https://www.linkedin.com/in/sarmishta-aratikatla-13223a213/"; // LinkedIn profile
 const EMAIL = "sarmishtaaratikatla@gmail.com"; // contact email
 const GITHUB_URL = "https://github.com/sarmishta16"; // GitHub profile
@@ -194,7 +194,7 @@ const topics = [
     ask: "What did she do at Techno Horizon?", // chip question
     phrases: ["techno horizon", "cybersecurity analyst", "security analyst", "hospitality technology"], // Techno Horizon phrases
     words: ["techno", "horizon", "hospitality", "iot", "startup", "analyst", "vulnerability", "vulnerabilities", "triage"], // Techno Horizon words
-    text: ["From May 2024 to May 2025, Sarmishta was a Cybersecurity Analyst at Techno Horizon in Dubai, owning security monitoring, risk assessment, and data protection for AI and IoT enabled hospitality technology."], // overview
+    text: ["From May 2024 to June 2025, Sarmishta was a Cybersecurity Analyst at Techno Horizon in Dubai, owning security monitoring, risk assessment, and data protection for AI and IoT enabled hospitality technology."], // overview
     bullets: [
       "Monitored and triaged security events across client systems, investigating suspicious activity and escalating incidents.", // bullet 1
       "Ran vulnerability and risk assessments on AI and IoT deployments and hardened access control and data protection.", // bullet 1b
@@ -214,7 +214,7 @@ const topics = [
     text: ["Sarmishta has three roles, most recent first:"], // lead in
     bullets: [
       "Bloomberg LP, New York (Jun to Aug 2026): Business Information Security Intern on the CISO team supporting Finance. Microsoft 365 migration risk assessment and a phishing simulation analytics dashboard.", // role 1
-      "Techno Horizon, Dubai (May 2024 to May 2025): Cybersecurity Analyst covering security monitoring, vulnerability and risk assessment, and fraud focused anomaly detection.", // role 2
+      "Techno Horizon, Dubai (May 2024 to June 2025): Cybersecurity Analyst covering security monitoring, vulnerability and risk assessment, and fraud focused anomaly detection.", // role 2
       "Mashreq Bank, Dubai (Jul to Sep 2022): Cybersecurity and Engineering Intern working with AML and compliance teams, SIEM monitoring, and NIST / ISO 27001 control testing.", // role 3
     ],
     links: [L.experience, L.resume], // useful links
