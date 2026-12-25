@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rent Is Due</title>
+<meta name="claude:search" content="A funny browser game about surviving 30 days in New York on an intern salary. You make one choice a day, watch money, energy, joy and work, and try to pay $1,650 in rent. Illustrated tiny apartment beside a growing paper receipt on taxi yellow. Also a budgeting game or life simulator.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="30 days in New York. One intern salary. $1,650 in rent. Good luck.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter+Tight:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Rent Is Due</h1><p>30 days in New York on an intern salary. Have $1,650 on day 30.</p></header>
+<main>
+  <section id="play">
+    <!-- Your apartment. app.js changes the light, the weather and everything you own. -->
+    <div id="room"></div>
+    <!-- Money and the three meters -->
+    <div id="stats"></div>
+    <!-- Today's story and choices -->
+    <div id="card" tabindex="-1" aria-live="polite"></div>
+  </section>
+  <!-- The receipt gets longer every day -->
+  <aside id="tape" aria-label="Your receipt"></aside>
+</main>
+<footer>
+  <form id="same"><label for="code">Play a friend's month</label><input id="code" inputmode="numeric" maxlength="5" placeholder="Month number" autocomplete="off"><button>Go</button></form>
+  <button id="fresh">Start a new month</button>
+</footer>
+<script src="content.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
