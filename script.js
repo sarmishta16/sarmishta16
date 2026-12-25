@@ -62,7 +62,7 @@ const heroPromptButtons = document.querySelectorAll("[data-ai-prompt]"); // quic
 const aiResetButton = document.querySelector("[data-ai-reset]"); // the "new chat" button
 
 // Shared links used in answers
-const RESUME_URL = "./Sarmishta-Aratikatla-Resume.pdf?v=2026-12-25"; // current resume file
+const RESUME_URL = "./Sarmishta-Aratikatla-Resume.pdf?v=2026-12-25b"; // current resume file
 const LINKEDIN_URL = "https://www.linkedin.com/in/sarmishta-aratikatla-13223a213/"; // LinkedIn profile
 const EMAIL = "sarmishtaaratikatla@gmail.com"; // contact email
 const GITHUB_URL = "https://github.com/sarmishta16"; // GitHub profile
@@ -78,7 +78,6 @@ const L = {
   skills: { text: "Skills section", href: "#skills" }, // jump to skills
   credentials: { text: "Credentials section", href: "#credentials" }, // jump to credentials
   ethRepo: { text: "Smart contract repo", href: "https://github.com/sarmishta16/Eth_Solidity-Smart-Contract" }, // project repo
-  ctiRepo: { text: "Threat intel repo", href: "https://github.com/sarmishta16/Mini-Threat-Intel-Harvester" }, // project repo
   gamePlay: { text: "Play CISO for a Day", href: "./ciso-for-a-day/" }, // playable game
   phishRepo: { text: "Phishing detector repo", href: "https://github.com/sarmishta16/IR-Project" }, // project repo
 };
@@ -124,7 +123,7 @@ const topics = [
     words: ["summary", "about", "profile", "background", "introduce", "introduction", "overview"], // summary words
     text: [
       "Sarmishta Aratikatla is a cybersecurity graduate student at NYIT in New York (MS Cybersecurity, 3.8 GPA) who most recently worked as a Business Information Security Intern on Bloomberg's CISO team supporting Finance.", // line 1
-      "Her focus is where security meets finance: GRC, regulatory compliance, security risk assessment, and data driven human risk analytics. She also brings hands on SIEM work from Mashreq Bank and project work in blockchain security and threat intelligence.", // line 2
+      "Her focus is where security meets finance: GRC, regulatory compliance, security risk assessment, and data driven human risk analytics. She also brings hands on SIEM work from Mashreq Bank and project work in phishing detection and blockchain security.", // line 2
     ],
     links: [L.resume, L.linkedin], // useful links
     next: ["bloomberg", "roles", "strengths", "skills"], // suggested next topics
@@ -317,15 +316,14 @@ const topics = [
     ask: "What projects has she built?", // chip question
     phrases: ["side projects", "personal projects", "what has she built", "github projects"], // project phrases
     words: ["project", "projects", "github", "built", "build", "portfolio", "repo", "repos", "code"], // project words
-    text: ["Four projects, all with code on GitHub:"], // lead in
+    text: ["Three projects, all with code on GitHub:"], // lead in
     bullets: [
       "CISO for a Day: a browser game about running security at a payments company, with 12 crises and real framework mappings. You can play it right now.", // project 1
       "Phishing Email Detector: group project web app that classifies suspicious emails and finds the most similar known scams, with 98.5% precision on held out test emails.", // project 2
-      "Mini Threat Intelligence Harvester: Python tool that collects and correlates indicators from multiple OSINT feeds.", // project 3
-      "Smart Contract for Ethereum Transactions: Solidity contract tested with Truffle and Ganache; fixed 3 critical vulnerabilities and improved reliability by 30%.", // project 4
+      "Smart Contract for Ethereum Transactions: Solidity contract tested with Truffle and Ganache; fixed 3 critical vulnerabilities and improved reliability by 30%.", // project 3
     ],
     links: [L.gamePlay, L.projects, L.github], // useful links
-    next: ["cisogame", "phishdetector", "threatintel"], // suggested next topics
+    next: ["cisogame", "phishdetector", "smartcontract"], // suggested next topics
   },
   {
     id: "cisogame", // security leadership game
@@ -351,7 +349,7 @@ const topics = [
       "On 2,545 held out test emails it reached 98.5% precision and 94.6% recall. It still caught 93.2% of phishing emails after they were reworded.", // result
     ],
     links: [L.phishRepo], // repo link
-    next: ["threatintel", "phishing", "projects"], // suggested next topics
+    next: ["smartcontract", "phishing", "projects"], // suggested next topics
   },
   {
     id: "smartcontract", // ethereum project
@@ -364,20 +362,7 @@ const topics = [
       "She researched DeFi transaction security and smart contract risk, then tested the contract with Truffle Suite and Ganache, finding and fixing 3 critical vulnerabilities and improving contract reliability by 30%.", // result
     ],
     links: [L.ethRepo], // repo link
-    next: ["fintech", "threatintel", "projects"], // suggested next topics
-  },
-  {
-    id: "threatintel", // threat intel project
-    chip: "Threat intel tool", // chip label
-    ask: "Tell me about the threat intelligence harvester.", // chip question
-    phrases: ["threat intelligence", "threat intel", "open source intelligence"], // CTI phrases
-    words: ["harvester", "osint", "indicators", "ioc", "iocs", "cti", "feeds"], // CTI words
-    text: [
-      "The Mini Threat Intelligence Harvester is a Python tool Sarmishta built to collect, process, and analyze large data sets from multiple open source intelligence feeds.", // what
-      "She designed data pipelines that structure raw indicators into actionable insights, then correlated indicators across sources to flag suspicious patterns and anomalous behavior for detection and investigation.", // how
-    ],
-    links: [L.ctiRepo], // repo link
-    next: ["projects", "skills", "mashreq"], // suggested next topics
+    next: ["fintech", "phishdetector", "projects"], // suggested next topics
   },
   {
     id: "education", // degrees
