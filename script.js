@@ -62,7 +62,7 @@ const heroPromptButtons = document.querySelectorAll("[data-ai-prompt]"); // quic
 const aiResetButton = document.querySelector("[data-ai-reset]"); // the "new chat" button
 
 // Shared links used in answers
-const RESUME_URL = "./Sarmishta-Aratikatla-Resume.pdf?v=2026-12-17"; // current resume file
+const RESUME_URL = "./Sarmishta-Aratikatla-Resume.pdf?v=2026-12-25"; // current resume file
 const LINKEDIN_URL = "https://www.linkedin.com/in/sarmishta-aratikatla-13223a213/"; // LinkedIn profile
 const EMAIL = "sarmishtaaratikatla@gmail.com"; // contact email
 const GITHUB_URL = "https://github.com/sarmishta16"; // GitHub profile
@@ -79,8 +79,8 @@ const L = {
   credentials: { text: "Credentials section", href: "#credentials" }, // jump to credentials
   ethRepo: { text: "Smart contract repo", href: "https://github.com/sarmishta16/Eth_Solidity-Smart-Contract" }, // project repo
   ctiRepo: { text: "Threat intel repo", href: "https://github.com/sarmishta16/Mini-Threat-Intel-Harvester" }, // project repo
-  apiRepo: { text: "AI API Builder repo", href: "https://github.com/sarmishta16/AI-API-Builder" }, // project repo
-  fimRepo: { text: "FIM tool repo", href: "https://github.com/sarmishta16/File-Integrity-Monitoring-Tool-FIM-" }, // project repo
+  gamePlay: { text: "Play CISO for a Day", href: "./ciso-for-a-day/" }, // playable game
+  phishRepo: { text: "Phishing detector repo", href: "https://github.com/sarmishta16/IR-Project" }, // project repo
 };
 
 /* --------------------------------------------------------------------------
@@ -317,15 +317,41 @@ const topics = [
     ask: "What projects has she built?", // chip question
     phrases: ["side projects", "personal projects", "what has she built", "github projects"], // project phrases
     words: ["project", "projects", "github", "built", "build", "portfolio", "repo", "repos", "code"], // project words
-    text: ["Four projects, each with a GitHub repo:"], // lead in
+    text: ["Four projects, all with code on GitHub:"], // lead in
     bullets: [
-      "Smart Contract for Ethereum Transactions: Solidity contract tested with Truffle and Ganache; fixed 3 critical vulnerabilities and improved reliability by 30%.", // project 1
-      "Mini Threat Intelligence Harvester: Python tool that collects and correlates indicators from multiple OSINT feeds.", // project 2
-      "AI API Builder: a project on AI API integration and backend API workflows.", // project 3
-      "File Integrity Monitoring Tool: detects unauthorized or unexpected file changes.", // project 4
+      "CISO for a Day: a browser game about running security at a payments company, with 12 crises and real framework mappings. You can play it right now.", // project 1
+      "Phishing Email Detector: group project web app that classifies suspicious emails and finds the most similar known scams, with 98.5% precision on held out test emails.", // project 2
+      "Mini Threat Intelligence Harvester: Python tool that collects and correlates indicators from multiple OSINT feeds.", // project 3
+      "Smart Contract for Ethereum Transactions: Solidity contract tested with Truffle and Ganache; fixed 3 critical vulnerabilities and improved reliability by 30%.", // project 4
     ],
-    links: [L.projects, L.github], // useful links
-    next: ["smartcontract", "threatintel", "skills"], // suggested next topics
+    links: [L.gamePlay, L.projects, L.github], // useful links
+    next: ["cisogame", "phishdetector", "threatintel"], // suggested next topics
+  },
+  {
+    id: "cisogame", // security leadership game
+    chip: "CISO for a Day", // chip label
+    ask: "Tell me about the CISO for a Day game.", // chip question
+    phrases: ["ciso for a day", "ciso game", "security game", "strategy game"], // game phrases
+    words: ["game", "play", "playable", "simulation"], // game words
+    text: [
+      "CISO for a Day is a browser strategy game Sarmishta created with AI assisted development. You run security at a fictional payments company for eight quarters, choosing what to fund and how to answer a crisis each quarter.", // what
+      "It has 12 crises. Its controls map to NIST CSF 2.0, and its scenarios draw on MITRE ATT&CK and New York's financial cybersecurity rule. Its balance was checked with 10,000 simulated games.", // detail
+    ],
+    links: [L.gamePlay], // play link
+    next: ["phishdetector", "strengths", "projects"], // suggested next topics
+  },
+  {
+    id: "phishdetector", // phishing email detector project
+    chip: "Phishing detector", // chip label
+    ask: "Tell me about the phishing email detector project.", // chip question
+    phrases: ["phishing email detector", "phishing detector", "email detector", "phishing project", "detect phishing"], // detector phrases
+    words: ["detector", "classifier", "fastapi", "embeddings", "scam", "scams"], // detector words
+    text: [
+      "Sarmishta worked on a group project that built a phishing email detector: paste in a suspicious email and it gives a verdict with a confidence score, plus the most similar known emails and their scam family.", // what
+      "On 2,545 held out test emails it reached 98.5% precision and 94.6% recall. It still caught 93.2% of phishing emails after they were reworded.", // result
+    ],
+    links: [L.phishRepo], // repo link
+    next: ["threatintel", "phishing", "projects"], // suggested next topics
   },
   {
     id: "smartcontract", // ethereum project
