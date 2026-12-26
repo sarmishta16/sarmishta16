@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heist in Reverse</title>
+<meta name="claude:search" content="A strategy game where you design a museum's security, then watch a thief try to beat it in real time. Place locks, cameras, lasers, guards and a decoy on a floor plan, send guards live, and read the incident report. Dark plum museum at night with mint camera beams. Also a stealth, tower defense or physical security game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="You are the museum. Design the security, then watch a thief try to beat it.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><h1>Heist in Reverse</h1><p>You are the museum. Design the security, then see if a thief can beat it.</p></div><nav id="nights" aria-label="Nights"></nav></header>
+<main>
+  <!-- The museum. Tap to place tools, or use the arrow keys and Enter. -->
+  <section id="floor"><canvas id="map" tabindex="0" role="application" aria-label="Museum floor plan. Use arrow keys to move, Enter to place, R to turn, Delete to remove."></canvas><p id="say" role="status" aria-live="polite"></p><div id="hud" hidden><div><span id="clock"></span><span id="state"></span></div><div class="sus"><i id="sus"></i></div></div></section>
+  <!-- Planning tools, live orders or the incident report -->
+  <aside id="panel"></aside>
+</main>
+<footer><p>Each thief is modeled on a kind of real attacker, from opportunist to insider. The museum and its visitors are invented.</p><button id="sound" aria-pressed="false">Sound off</button></footer>
+<script src="content.js"></script>
+<script src="engine.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
